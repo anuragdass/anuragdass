@@ -4,7 +4,7 @@
 
 I build AI agents, RAG and text-to-SQL systems and take them to production, from the backend and cloud infrastructure to the React interface. I have 3 years of experience and currently work as a Software Engineer at Cynet.
 
-[Portfolio](https://portfolio-one-jade-31.vercel.app) · [LinkedIn](https://linkedin.com/in/anuragdas99) · [Email](mailto:anuragdas95000@gmail.com)
+[Portfolio](https://anuragdass.vercel.app) · [LinkedIn](https://linkedin.com/in/anuragdas99) · [Email](mailto:anuragdas95000@gmail.com)
 
 ## What I do
 
