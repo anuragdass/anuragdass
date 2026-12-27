@@ -1,25 +1,44 @@
 # Anurag Das
 
-Software engineer working on Python backends and AI systems. At Cynet I build agentic RAG systems with LangGraph and Vertex AI. Before that, at RubicoIT, I built LLM features, background processing and reporting pipelines with Django, Celery and MSSQL.
+**AI Engineer** · Dehradun, India
+
+I build AI agents, RAG and text-to-SQL systems and take them to production, from the backend and cloud infrastructure to the React interface. I have 3 years of experience and currently work as a Software Engineer at Cynet.
 
 [Portfolio](https://portfolio-one-jade-31.vercel.app) · [LinkedIn](https://linkedin.com/in/anuragdas99) · [Email](mailto:anuragdas95000@gmail.com)
 
-## What I work on
+## What I do
 
-- **AI agents and RAG:** multi-step agent workflows, retrieval over company data, and checks on model output before it is used
-- **Backend services:** APIs, database design and query optimization
-- **Background processing:** task queues, scheduled jobs and data pipelines
-- **Deployment:** containerized services on Google Cloud
+- **Agents and RAG:** LangGraph and LangChain agents, hybrid search with reranking, text-to-SQL and MCP servers
+- **LLM evaluation:** golden sets, tracing, and CI checks that run on every prompt or model change
+- **Safe AI systems:** prompt-injection defences, least-privilege data access, cited answers and human review
+- **Backend and data:** FastAPI and Django services, background processing and ETL pipelines
 
-## Tools I use
+## Selected results
 
-| | |
+- Raised retrieval recall by 34% over vector-only search
+- Cut compliance review from about 25 minutes to 4 minutes per case
+- Reached 86% execution accuracy on a 100-question text-to-SQL test set
+
+## Experience
+
+| Role | Company | Period |
+|---|---|---|
+| Software Engineer | Cynet | Dec 2025 – Present |
+| Software Engineer (promoted from Associate) | Rubico IT | Nov 2023 – Dec 2025 |
+
+## Skills
+
+| Area | Tools |
 |---|---|
-| **Backend** | Python, FastAPI, Django, Celery |
-| **AI** | LangChain, LangGraph, Vertex AI, RAG |
-| **Data** | PostgreSQL, pgvector, Redis, MSSQL |
-| **Infrastructure** | Docker, Google Cloud Run, GitHub Actions |
+| **AI** | LangGraph, LangChain, FastMCP, Claude, OpenAI, Gemini, Ragas, LangSmith |
+| **Backend** | Python, FastAPI, Django, Celery, REST, WebSockets, SSE |
+| **Frontend** | React, Redux Toolkit |
+| **Data** | PostgreSQL, pgvector, BigQuery, MySQL, MSSQL, MongoDB, Redis |
+| **Cloud and DevOps** | Google Cloud, Terraform, Docker, GitHub Actions |
 
-## Education
+## Awards and education
 
-Master of Computer Applications in AI and ML, SRHU
+- Product of the Year Award and Golden Contribution Award, Cynet
+- Technical Competency Recognition Award, Rubico IT
+- MCA, Swami Rama Himalayan University, Gold Medalist (CGPA 9.15/10)
+- B.Sc. (PCM), Kumaun University
