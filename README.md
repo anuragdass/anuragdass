@@ -1,16 +1,25 @@
-## Hi there 👋
+# Anurag Das
 
-<!--
-**anuragdass/anuragdass** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software engineer working on Python backends and AI systems. At Cynet I build agentic RAG systems with LangGraph and Vertex AI. Before that, at RubicoIT, I built LLM features, background processing and reporting pipelines with Django, Celery and MSSQL.
 
-Here are some ideas to get you started:
+[Portfolio](https://portfolio-one-jade-31.vercel.app) · [LinkedIn](https://linkedin.com/in/anuragdas99) · [Email](mailto:anuragdas95000@gmail.com)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I work on
+
+- **AI agents and RAG:** multi-step agent workflows, retrieval over company data, and checks on model output before it is used
+- **Backend services:** APIs, database design and query optimization
+- **Background processing:** task queues, scheduled jobs and data pipelines
+- **Deployment:** containerized services on Google Cloud
+
+## Tools I use
+
+| | |
+|---|---|
+| **Backend** | Python, FastAPI, Django, Celery |
+| **AI** | LangChain, LangGraph, Vertex AI, RAG |
+| **Data** | PostgreSQL, pgvector, Redis, MSSQL |
+| **Infrastructure** | Docker, Google Cloud Run, GitHub Actions |
+
+## Education
+
+Master of Computer Applications in AI and ML, SRHU
