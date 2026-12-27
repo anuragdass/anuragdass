@@ -17,7 +17,7 @@ I build AI agents, RAG and text-to-SQL systems and take them to production, from
 
 - Raised retrieval recall by 34% over vector-only search
 - Cut compliance review from about 25 minutes to 4 minutes per case
-- Reached 86% execution accuracy on a 100-question text-to-SQL test set
+- Reached 96% execution accuracy on a 100-question text-to-SQL test set
 
 ## Experience
 
